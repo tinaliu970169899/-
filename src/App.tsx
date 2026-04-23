@@ -579,7 +579,7 @@ export default function App() {
           {[
             {
               name: "正念數位學習平台 (mbsr.space)",
-              image: "attachment_0.png",
+              <img src="https://example.com/image.jpg" alt="正念數位學習平台" />,
               desc: "由專業正念導師維護的線上學習平台，提供系統化的冥想錄音與正念引導，適合所有程度的練習者。",
               link: "https://mbsr.space/",
               type: "website"
